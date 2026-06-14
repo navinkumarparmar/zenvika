@@ -176,7 +176,7 @@ export default function Footer() {
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                 <FiMapPin size={16} style={{ color: 'var(--accent)' }} />
-                <span>Silicon Valley, CA, USA</span>
+                <span>Ahmedabad, Gujarat, India</span>
               </div>
             </div>
           </div>
@@ -195,7 +195,7 @@ export default function Footer() {
           }}
         >
           <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
-            &copy; {currentYear} Zenvika Inc. All rights reserved. Built with secure methodologies.
+            &copy; {currentYear} Zenvika Technologies Pvt. Ltd. All rights reserved. Built with secure methodologies.
           </span>
           <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
             <Link to="/privacy-policy" style={legalLinkStyle}>Privacy Policy</Link>

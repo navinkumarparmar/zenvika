@@ -107,7 +107,7 @@ export default function Contact() {
                           name="phone"
                           value={formData.phone}
                           onChange={handleChange}
-                          placeholder="+1 (555) 000-0000"
+                          placeholder="+91 98765 43210"
                         />
                       </div>
                       <div className="form-group">
@@ -119,7 +119,7 @@ export default function Contact() {
                           name="company"
                           value={formData.company}
                           onChange={handleChange}
-                          placeholder="Enterprise Inc."
+                          placeholder="Enterprise Pvt. Ltd."
                         />
                       </div>
                     </div>
@@ -268,7 +268,7 @@ export default function Contact() {
                   <div>
                     <h4 style={{ fontSize: '1rem', fontWeight: 700 }}>Monday - Friday</h4>
                     <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>
-                      9:00 AM - 6:00 PM (Pacific Standard Time)
+                      9:30 AM - 6:30 PM (Indian Standard Time)
                     </p>
                     <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '4px' }}>
                       * Note: Dedicated security support is available 24/7 for clients with active SLA agreements.
@@ -294,10 +294,10 @@ export default function Contact() {
                     <FiMapPin />
                   </div>
                   <div>
-                    <h4 style={{ fontSize: '1rem', fontWeight: 700 }}>Silicon Valley Office</h4>
+                    <h4 style={{ fontSize: '1rem', fontWeight: 700 }}>Ahmedabad Office</h4>
                     <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>
-                      300 Lakeside Ave, Suite 1200<br />
-                      Silicon Valley, CA 94025, USA
+                      4th Floor, Zenvika House, S.G. Highway<br />
+                      Ahmedabad, Gujarat 380054, India
                     </p>
                   </div>
                 </div>

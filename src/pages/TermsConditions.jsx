@@ -71,7 +71,7 @@ export default function TermsConditions() {
               6. Governing Law and Dispute Resolution
             </h2>
             <p>
-              These Terms and any contracts arising from them are governed by and construed in accordance with the laws of the State of California, USA, without regard to conflict of law principles. Any dispute arising under these Terms shall be resolved through binding arbitration in Santa Clara County, California.
+              These Terms and any contracts arising from them are governed by and construed in accordance with the laws of India, without regard to conflict of law principles. Any dispute arising under these Terms shall be subject to the exclusive jurisdiction of the courts located in Ahmedabad, Gujarat, India.
             </p>
           </section>
         </div>

@@ -70,10 +70,10 @@ export default function PrivacyPolicy() {
 
           <section>
             <h2 style={{ fontSize: '1.4rem', color: 'var(--text-primary)', marginBottom: '12px' }}>
-              5. GDPR and CCPA Compliance
+              5. GDPR, DPDP, and Data Privacy Rights
             </h2>
             <p style={{ marginBottom: '12px' }}>
-              If you reside in the European Economic Area (EEA) or California, you are granted specific rights under the GDPR and CCPA, including:
+              If you reside in India, the European Economic Area (EEA), or other jurisdictions with active data protection frameworks (such as the DPDP Act, GDPR, or CCPA), you are granted specific rights regarding your personal data, including:
             </p>
             <ul style={{ paddingLeft: '20px' }}>
               <li>The right to request access to and receive copies of your personal data.</li>
